@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "denote.sql-browser",
+  "name": "SQL browser",
+  "version": "0.1.0",
+  "description": "SQLite schemas and query results next to your notes.",
+  "publisher": {
+    "name": "Denote",
+    "url": "https://github.com/denote-io/denote-sql-browser"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/denote-io/denote-sql-browser",
+  "icon": "icon.svg",
+  "category": "code",
+  "compatibility": {
+    "apiVersion": 1,
+    "minimumDenoteVersion": "1.1.14",
+    "maximumDenoteVersion": "2.0.0"
+  },
+  "permissions": [],
+  "entrypoint": "dist/index.js",
+  "documentation": "guide.md"
+}
